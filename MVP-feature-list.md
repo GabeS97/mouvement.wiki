@@ -1,12 +1,9 @@
 # Database/Board 
-## C: Create a new database/board in order to be able to store tasks/events 
-## R: Read all the boards that have been seeded by default and boards that have been created 
-## U: Update existing boards with a new cover image, new title, and more
-## D: Delete the boards that are currently existing in our home page 
+- Users can create a database/board for new tasks and events 
+- Users can edit their database/board with a cover image or title change
+- Users can delete their database/board
 
 # Task 
-## C: Create new tasks for our database/boards
-## R: Read all the tasks that have been created for specific boards 
-## U: Update the contents of the tasks that have been created
-## D: Delete the tasks that are currently existing in our specific boards/database
-
+- Users can create a task that will belong to specific databases/boards
+- Users can edit their tasks inside each specific database/board
+- Users can delete their tasks living in specific databases/boards 
