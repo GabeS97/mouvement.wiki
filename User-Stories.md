@@ -38,7 +38,7 @@
 ## Tasks 
 
 ### CREATE
- - As a logged in user, after you created a board, you will be directed to page with the desired layout of the board and will then be able to add tasks to the board 
+ - As a logged in user, after you created a board, you will be directed to page with the desired layout of the board and here you will then be able to add tasks to the board 
 
 ### READ
  - You will be able to see all the tasks that you have added onto the board 
@@ -50,3 +50,15 @@
 
 ### DELETE 
  - As a signed in user, you will have the ability to delete the tasks that you have created
+
+# Bonus features 
+
+## Comments
+### CREATE 
+ - As a signed in users, you will have access to creating a comment on database and on the tasks, however, it must be noted that this feature will not be available to all the databases and tasks 
+### READ 
+ - As a signed in user you will have access to view all the comments that had been made on that specific database or task
+### EDIT
+ - If the creation of a comment to a database or a task is permitted, you will also be able to edit the comment 
+### DELETE
+ - If the creation of a comment to a database or a task is permitted, you will also be able to delete the comment 
