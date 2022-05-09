@@ -1,0 +1,1 @@
+This is the Notion Clone db schema 
